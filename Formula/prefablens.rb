@@ -1,23 +1,23 @@
 class Prefablens < Formula
   desc "Semantic diff for UnityYAML assets"
   homepage "https://github.com/hashiiiii/PrefabLens"
-  version "0.13.0"
+  version "0.13.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/hashiiiii/PrefabLens/releases/download/v#{version}/prefablens-macos-arm64.zip"
-      sha256 "2a746c88b567ee657273c50175a8aba41ae55bd910abf261aa6de6aaca905bb7"
+      sha256 "d42de829521c5cacf3bae996c46285ced66c96a78ea7cbfa6aea562a3cc0728d"
     end
     on_intel do
       url "https://github.com/hashiiiii/PrefabLens/releases/download/v#{version}/prefablens-macos-x64.zip"
-      sha256 "d4628753e9f9a365ffcd3035b1e69c3cd2da48a6ea5c7279d4ba81d2f7913ad0"
+      sha256 "3b7d574864ea871a3d3554f6918400ba400d950277893909ddd3e1796f7dffde"
     end
   end
   on_linux do
     on_intel do
       url "https://github.com/hashiiiii/PrefabLens/releases/download/v#{version}/prefablens-linux-x64.zip"
-      sha256 "990c77b9e74991240ff1a97a229d7305f441a5654573a4537113f3fe6c967136"
+      sha256 "114b379ca09e9483efb626f1b993eb7bc412eabcfdb5163f0f9f031a594d2761"
     end
   end
 
